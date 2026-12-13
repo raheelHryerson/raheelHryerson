@@ -1,14 +1,7 @@
-
 # Hey, I'm Raheel 👋
 
 **Senior Software Engineer | Toronto, Canada**
 
-I enjoy building software, exploring mathematics, and understanding
-how complex systems work.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raheel-hassan-149832170/)
-
-## About Me
 
 - 💻 Building backend systems, microservices, and distributed applications.
 - 🤖 Exploring Generative AI, LLMs, RAG, and computer vision.
